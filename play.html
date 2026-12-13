@@ -48,23 +48,24 @@
         <section class="versions-section" id="play">
             <h2 class="section-title">Play</h2>
             <p class="section-subtitle">Play right in your browser. WASM is faster. Use JS if WASM doesn't load on your device.</p>
-            <div class="versions versions--single" id="play-cards">
+            <div class="versions" id="play-cards">
                 <article class="version-card">
-                    <p class="version-card__kind">Latest release</p>
+                    <p class="version-card__kind">Stable</p>
                     <h3 class="version-card__name">Version <span class="release-version">1.6</span></h3>
                     <div class="version-card__buttons">
                         <a class="btn btn--primary" href="versions/1.12WASM.html">Play WASM</a>
                         <a class="btn btn--ghost" href="versions/1.12JS.html">Play JS</a>
                     </div>
+                    <p class="version-card__note">The finished version. Best for most players.</p>
                 </article>
-                <article class="version-card version-card--beta" id="beta-card" hidden>
+                <article class="version-card version-card--beta" id="beta-card">
                     <p class="version-card__kind"><span class="badge">Beta</span></p>
-                    <h3 class="version-card__name">Version <span class="beta-version">1.6 Beta</span></h3>
+                    <h3 class="version-card__name">Version <span class="beta-version">1.7 Beta</span></h3>
                     <div class="version-card__buttons">
                         <a class="btn btn--primary" href="https://treasureclient.github.io/Treasure-Client-src/">Play WASM</a>
                         <a class="btn btn--ghost" href="https://treasureclient.github.io/Treasure-Client-src/js.html">Play JS</a>
                     </div>
-                    <p class="version-card__note">The newest version before its release. May have bugs.</p>
+                    <p class="version-card__note">The next version, still being made. May have bugs.</p>
                 </article>
             </div>
         </section>
@@ -74,7 +75,7 @@
             <p class="section-subtitle">Download a single .html file and open it in your browser anytime, even offline.</p>
             <div class="versions versions--single">
                 <article class="version-card">
-                    <p class="version-card__kind">Latest release</p>
+                    <p class="version-card__kind">Stable</p>
                     <h3 class="version-card__name">Version <span class="release-version">1.6</span></h3>
                     <div class="version-card__buttons">
                         <a class="btn btn--primary" id="dl-wasm" href="https://github.com/TreasureClient/treasureclient.github.io/releases/download/V1.6/Treasure-Client_1.6_WASM.html">Download WASM</a>
@@ -111,11 +112,13 @@
                 if (!info || !info.version) return;
                 // Only show the Beta card when the beta is newer than the release (not right after a release)
                 var base = String(info.version).replace(/\s*beta\s*/i, '').trim();
-                if (base === RELEASE) return;
+                if (base === RELEASE) {
+                    document.getElementById('beta-card').hidden = true;
+                    document.getElementById('play-cards').classList.add('versions--single');
+                    return;
+                }
                 var v = /beta/i.test(info.version) ? info.version : info.version + ' Beta';
                 document.querySelectorAll('.beta-version').forEach(function (el) { el.textContent = v; });
-                document.getElementById('beta-card').hidden = false;
-                document.getElementById('play-cards').classList.remove('versions--single');
             })
             .catch(function () {});
 
