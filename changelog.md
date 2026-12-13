@@ -224,3 +224,54 @@ Added mods
 New
 
 -F2 screenshots show the menus and HUD
+
+------------------------------------------------------
+1.6
+
+Modern blocks and fixes
+
+New
+
+-New Singleplayer and Multiplayer screens
+
+-New Frost background
+
+-CPS Counter shows left and right clicks
+
+------
+
+Added mods
+
+-Depixelate: makes far-away blocks look clear (can lower FPS)
+
+------
+
+Modern blocks
+
+-Missing modern blocks now show, like leaf litter
+
+-Servers with the Treasure Client plugin show real modern blocks and the full world height, from Y -64 to 319
+
+------
+
+Fixed
+
+-CPS Counter stuck at 0, and mouse clicks not showing in Keystrokes
+
+-Modern blocks flashing as another block for a moment
+
+-Shields showing as music discs
+
+-Fullbright needing a reload
+
+-FPS Reducer lowering FPS while you play
+
+-Servers in the list not showing their ping
+
+-Zoom and profile bugs
+
+------
+
+Removed
+
+-Bobby, because it made long sessions slower
