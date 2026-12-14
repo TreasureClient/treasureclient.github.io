@@ -260,6 +260,8 @@ Fixed
 
 -Modern blocks flashing as another block for a moment
 
+-Blocks like lanterns showing up and then vanishing on servers
+
 -Shields showing as music discs
 
 -Fullbright needing a reload
