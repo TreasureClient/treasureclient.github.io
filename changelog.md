@@ -262,6 +262,8 @@ Fixed
 
 -Blocks like lanterns showing up and then vanishing on servers
 
+-The game freezing at about 5 fps after being AFK on busy servers, and FPS Reducer not bringing the frame rate back when you move
+
 -Shields showing as music discs
 
 -Fullbright needing a reload
