@@ -268,6 +268,8 @@ Fixed
 
 -The game staying at about 5 fps while you play (it now also says in chat why FPS is low)
 
+-Freezes and low FPS now explain themselves in a yellow chat line
+
 -Shields showing as music discs
 
 -Fullbright needing a reload
