@@ -266,11 +266,7 @@ Fixed
 
 -High ping on busy servers when your device gets hot (.lag now shows if a high ping is the game or your connection)
 
--The game staying at about 5 fps while you play (it now also says in chat why FPS is low)
-
--Freezes and low FPS now explain themselves in a yellow chat line
-
--New .why chat command: shows what slowed the game down in the last 20 seconds
+-The game dropping to 1-3 FPS with glitchy terrain until you opened a menu or rejoined
 
 -Shields showing as music discs
 
