@@ -270,6 +270,8 @@ Fixed
 
 -Freezes and low FPS now explain themselves in a yellow chat line
 
+-New .why chat command: shows what slowed the game down in the last 20 seconds
+
 -Shields showing as music discs
 
 -Fullbright needing a reload
