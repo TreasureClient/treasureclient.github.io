@@ -266,6 +266,8 @@ Fixed
 
 -High ping on busy servers when your device gets hot (.lag now shows if a high ping is the game or your connection)
 
+-The game staying at about 5 fps while you play (it now also says in chat why FPS is low)
+
 -Shields showing as music discs
 
 -Fullbright needing a reload
