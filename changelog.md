@@ -264,6 +264,8 @@ Fixed
 
 -The game freezing at about 5 fps after being AFK on busy servers, and FPS Reducer not bringing the frame rate back when you move
 
+-High ping on busy servers when your device gets hot (.lag now shows if a high ping is the game or your connection)
+
 -Shields showing as music discs
 
 -Fullbright needing a reload
